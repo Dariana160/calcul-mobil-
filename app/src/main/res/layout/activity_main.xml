@@ -3,43 +3,113 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:orientation="vertical"
-    android:gravity="center"
-    android:padding="24dp"
-    android:background="#FFF8F5">
+    android:padding="20dp"
+    android:background="#F8F5F2">
 
     <TextView
-        android:layout_width="wrap_content"
+        android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:text="FASHION MIRROR"
-        android:textColor="#6D3B50"
-        android:textSize="30sp"
+        android:textSize="28sp"
         android:textStyle="bold"
-        android:letterSpacing="0.08"
-        android:layout_marginBottom="12dp" />
+        android:textColor="#292321"
+        android:gravity="center"
+        android:layout_marginBottom="8dp" />
 
     <TextView
-        android:layout_width="wrap_content"
+        android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:text="Stilul tău. Regulile tale."
-        android:textColor="#765C66"
-        android:textSize="18sp"
-        android:layout_marginBottom="36dp" />
+        android:textSize="16sp"
+        android:textColor="#82736D"
+        android:gravity="center"
+        android:layout_marginBottom="24dp" />
 
-    <Button
-        android:id="@+id/btnCatalog"
+    <TextView
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:text="Explorează hainele"
-        android:textColor="#FFFFFF"
-        android:backgroundTint="#8E536A"
-        android:layout_marginBottom="16dp" />
+        android:text="Alege colecția"
+        android:textSize="21sp"
+        android:textStyle="bold"
+        android:textColor="#292321"
+        android:layout_marginBottom="12dp" />
 
-    <Button
-        android:id="@+id/btnSavedOutfits"
+    <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:text="Ținutele mele"
-        android:textColor="#6D3B50"
-        android:backgroundTint="#EBD8DF" />
+        android:orientation="horizontal"
+        android:layout_marginBottom="20dp">
+
+        <Button
+            android:id="@+id/btnWomen"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Femei"
+            android:backgroundTint="#A77B72" />
+
+        <Button
+            android:id="@+id/btnMen"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Bărbați"
+            android:backgroundTint="#82736D" />
+
+        <Button
+            android:id="@+id/favoritesPageButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="♥ Favoritele mele"
+            android:layout_marginTop="10dp"
+            android:layout_marginBottom="10dp"
+            android:backgroundTint="#A77B72" />
+
+        <Button
+            android:id="@+id/outfitCreatorButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Creează o ținută"
+            android:layout_marginBottom="10dp"
+            android:backgroundTint="#82736D" />
+
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/txtSectionTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Haine femei"
+        android:textSize="21sp"
+        android:textStyle="bold"
+        android:textColor="#292321"
+        android:layout_marginBottom="12dp" />
+
+    <HorizontalScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:scrollbars="none"
+        android:layout_marginBottom="16dp">
+
+        <LinearLayout
+            android:id="@+id/categoryContainer"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal" />
+
+    </HorizontalScrollView>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <LinearLayout
+            android:id="@+id/clothesContainer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical" />
+
+    </ScrollView>
 
 </LinearLayout>

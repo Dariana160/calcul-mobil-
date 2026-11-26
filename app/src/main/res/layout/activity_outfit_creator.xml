@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F8F5F2">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Creator de ținute"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:textColor="#292321"
+            android:paddingBottom="20dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Alege partea de sus"
+            android:textSize="17sp"
+            android:textStyle="bold" />
+
+        <Spinner
+            android:id="@+id/spinnerTop"
+            android:layout_width="match_parent"
+            android:layout_height="55dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Alege pantalonii"
+            android:textSize="17sp"
+            android:textStyle="bold"
+            android:layout_marginTop="15dp" />
+
+        <Spinner
+            android:id="@+id/spinnerPants"
+            android:layout_width="match_parent"
+            android:layout_height="55dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Alege încălțămintea"
+            android:textSize="17sp"
+            android:textStyle="bold"
+            android:layout_marginTop="15dp" />
+
+        <Spinner
+            android:id="@+id/spinnerShoes"
+            android:layout_width="match_parent"
+            android:layout_height="55dp" />
+
+        <Button
+            android:id="@+id/createOutfitButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Creează ținuta"
+            android:layout_marginTop="25dp"
+            android:backgroundTint="#A77B72" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Ținuta selectată"
+            android:textSize="21sp"
+            android:textStyle="bold"
+            android:textColor="#292321"
+            android:layout_marginTop="25dp" />
+
+        <LinearLayout
+            android:id="@+id/outfitPreview"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="12dp" />
+
+        <Button
+            android:id="@+id/saveOutfitButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Salvează ținuta"
+            android:layout_marginTop="15dp"
+            android:backgroundTint="#82736D" />
+
+        <TextView
+            android:id="@+id/savedOutfitsText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Ținutele mele salvate"
+            android:textSize="21sp"
+            android:textStyle="bold"
+            android:textColor="#292321"
+            android:layout_marginTop="25dp" />
+
+        <LinearLayout
+            android:id="@+id/savedOutfitsContainer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="8dp" />
+
+    </LinearLayout>
+
+</ScrollView>

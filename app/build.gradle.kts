@@ -10,7 +10,7 @@ android {
 
     defaultConfig {
         applicationId = "com.fashionmirror.app"
-        minSdk = 24
+        minSdk = 26
         targetSdk = 37
         versionCode = 1
         versionName = "1.0"
@@ -40,4 +40,5 @@ dependencies {
     testImplementation(libs.junit)
     androidTestImplementation(libs.espresso.core)
     androidTestImplementation(libs.ext.junit)
+    implementation("com.github.bumptech.glide:glide:4.16.0")
 }

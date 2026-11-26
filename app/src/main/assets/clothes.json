@@ -1,0 +1,84 @@
+{
+  "clothes": [
+    {
+      "id": 1,
+      "name": "Tricou basic",
+      "category": "Bluze",
+      "gender": "Femei",
+      "price": 49,
+      "image": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=600"
+    },
+    {
+      "id": 2,
+      "name": "Pulover bej",
+      "category": "Bluze",
+      "gender": "Femei",
+      "price": 119,
+      "image": "https://images.unsplash.com/photo-1576566588028-4147f3842f27?w=600"
+    },
+    {
+      "id": 3,
+      "name": "Hanorac casual",
+      "category": "Bluze",
+      "gender": "Barbati",
+      "price": 139,
+      "image": "https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=600"
+    },
+    {
+      "id": 4,
+      "name": "Blugi clasici",
+      "category": "Pantaloni",
+      "gender": "Barbati",
+      "price": 149,
+      "image": "https://images.unsplash.com/photo-1542272604-787c3835535d?w=600"
+    },
+    {
+      "id": 5,
+      "name": "Pantaloni eleganti",
+      "category": "Pantaloni",
+      "gender": "Barbati",
+      "price": 129,
+      "image": "https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?w=600"
+    },
+    {
+      "id": 6,
+      "name": "Rochie neagra",
+      "category": "Rochii",
+      "gender": "Femei",
+      "price": 179,
+      "image": "https://images.unsplash.com/photo-1539008835657-9e8e9680c956?w=600"
+    },
+    {
+      "id": 7,
+      "name": "Rochie de vara",
+      "category": "Rochii",
+      "gender": "Femei",
+      "price": 149,
+      "image": "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=600"
+    },
+    {
+      "id": 8,
+      "name": "Sneakers albi",
+      "category": "Incaltaminte",
+      "gender": "Unisex",
+      "price": 229,
+      "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=600"
+    },
+    {
+      "id": 9,
+      "name": "Cizme elegante",
+      "category": "Incaltaminte",
+      "gender": "Femei",
+      "price": 259,
+      "image": "https://images.unsplash.com/photo-1608256246200-53e635b5b65f?w=600"
+    },
+    {
+      "id": 10,
+      "name": "Geanta de umar",
+      "category": "Accesorii",
+      "gender": "Femei",
+      "price": 159,
+      "image": "https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=600"
+    }
+  ]
+}
